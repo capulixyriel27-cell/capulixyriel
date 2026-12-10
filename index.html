@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Xyriel D. Capuli — Aspiring Frontend Developer building clean, thoughtful, and responsive web interfaces." />
+  <title>Xyriel D. Capuli | Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#home">
+        <span class="brand-badge">XC</span>
+        <span>Xyriel D. Capuli</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a class="nav-cta" href="#contact">Get in touch</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="bento-hero">
+        <div class="card hero-main">
+          <div>
+            <div class="status-pill">
+              <span class="dot"></span>
+              OPEN TO INTERNSHIPS &amp; ENTRY ROLES
+            </div>
+            <h1 class="hero-title">Hi, I’m <span>Xyriel D. Capuli</span> — crafting clear web interfaces.</h1>
+            <p class="hero-role">Aspiring Frontend Developer · IT Student</p>
+            <p class="hero-desc">
+              I enjoy turning practical ideas into clean, responsive, and easy-to-navigate web pages. Currently growing my frontend, UI layout, and problem-solving skills through academic work and hands-on builds.
+            </p>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View Projects ↓</a>
+            <a class="btn btn-secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-side">
+          <div class="code-panel" aria-label="Developer profile snippet">
+            <div class="panel-top">
+              <div class="lights"><i></i><i></i><i></i></div>
+              <span>xyriel.profile.js</span>
+            </div>
+            <p><span class="kw">const</span> profile = {</p>
+            <p>&nbsp;&nbsp;<span class="pr">name</span>: <span class="st">'Xyriel D. Capuli'</span>,</p>
+            <p>&nbsp;&nbsp;<span class="pr">focus</span>: <span class="st">'Frontend &amp; UI'</span>,</p>
+            <p>&nbsp;&nbsp;<span class="pr">stack</span>: [<span class="st">'HTML'</span>, <span class="st">'CSS'</span>, <span class="st">'JS'</span>, <span class="st">'React'</span>],</p>
+            <p>&nbsp;&nbsp;<span class="pr">location</span>: <span class="st">'Philippines'</span></p>
+            <p>};</p>
+            <p class="cm">// learning by building every week</p>
+          </div>
+
+          <div class="card quick-meta">
+            <div class="meta-item">
+              <small>Primary Track</small>
+              <strong>Frontend Dev</strong>
+            </div>
+            <div class="meta-item">
+              <small>Current Focus</small>
+              <strong>React &amp; Responsive UI</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block container" id="about">
+      <div class="section-head">
+        <div>
+          <span class="kicker">01 / About</span>
+          <h2 class="sec-title">Practical, curious, and steady.</h2>
+        </div>
+      </div>
+
+      <div class="about-grid">
+        <div class="card about-copy">
+          <p class="lead">I’m building a strong foundation in frontend development and everyday user interface design.</p>
+          <p>
+            Through school projects and personal practice, I’ve worked on structuring web layouts, sketching user flows, and understanding how front-end interfaces connect with data and real user tasks.
+          </p>
+          <p>
+            I value clarity over clutter—making sure buttons, forms, and sections feel intuitive on both desktop and mobile screens.
+          </p>
+        </div>
+
+        <div class="approach-card">
+          <div>
+            <h3>How I Work</h3>
+            <p style="color: var(--muted);">
+              Start with a clear user goal, build a clean structure first, test how it behaves, and refine details step by step.
+            </p>
+          </div>
+          <div>
+            <span class="focus-tag">FOCUS: CLEAN UI · RESPONSIVE LAYOUTS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block container" id="projects">
+      <div class="section-head">
+        <div>
+          <span class="kicker">02 / Selected Projects</span>
+          <h2 class="sec-title">Academic &amp; practice builds.</h2>
+        </div>
+        <p class="sec-sub">Click any project card to inspect the problem, role, and key takeaways.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="preview-box preview-1">
+            <span class="preview-badge">01 · Web Platform</span>
+            <div class="preview-mockup">
+              <span><strong>Campus Hub</strong> · Event Board</span>
+              <span style="color: var(--accent); font-weight: 600;">Active</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Student Event Management Platform</h3>
+            <p>Centralized event listing and registration flow designed to help students discover campus activities easily.</p>
+            <div class="tags">
+              <span>React</span>
+              <span>Vite</span>
+              <span>CSS</span>
+            </div>
+            <button class="inspect-btn" data-project="event">Inspect details →</button>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="preview-box preview-2">
+            <span class="preview-badge">02 · UI / System Flow</span>
+            <div class="preview-mockup">
+              <span><strong>AquaTrack</strong> · Delivery Log</span>
+              <span style="color: #2563eb; font-weight: 600;">Prototype</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Water Refilling Order &amp; Delivery Log</h3>
+            <p>Screen flow and interface concept for logging refill requests, customer details, and delivery status.</p>
+            <div class="tags">
+              <span>Wireframes</span>
+              <span>UI Flow</span>
+              <span>UX</span>
+            </div>
+            <button class="inspect-btn" data-project="water">Inspect details →</button>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="preview-box preview-3">
+            <span class="preview-badge">03 · Low-Fi Concept</span>
+            <div class="preview-mockup">
+              <span><strong>SliceOrder</strong> · Menu Builder</span>
+              <span style="color: var(--terracotta); font-weight: 600;">Concept</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Pizza Ordering Interface Concept</h3>
+            <p>Low-fidelity ordering layout focused on clear menu selection, size options, and checkout clarity.</p>
+            <div class="tags">
+              <span>Layout</span>
+              <span>Prototyping</span>
+              <span>User Journey</span>
+            </div>
+            <button class="inspect-btn" data-project="pizza">Inspect details →</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="note-footnote">
+        Note: These showcase academic coursework and design/practice prototypes prepared by Xyriel D. Capuli.
+      </p>
+    </section>
+
+    <section class="block container" id="skills">
+      <div class="section-head">
+        <div>
+          <span class="kicker">03 / Toolkit</span>
+          <h2 class="sec-title">Technologies &amp; skills.</h2>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="card skill-box">
+          <span class="skill-num">01</span>
+          <h3>Web Fundamentals</h3>
+          <p>Semantic HTML5, modern CSS3 (Flexbox &amp; Grid), and JavaScript fundamentals.</p>
+          <span class="skill-level">CORE FOUNDATION</span>
+        </div>
+
+        <div class="card skill-box">
+          <span class="skill-num">02</span>
+          <h3>Frontend Tools</h3>
+          <p>Component-based thinking with React, Vite, Tailwind CSS, and VS Code.</p>
+          <span class="skill-level">ACTIVE LEARNING</span>
+        </div>
+
+        <div class="card skill-box">
+          <span class="skill-num">03</span>
+          <h3>Database Basics</h3>
+          <p>Relational table structure and basic querying using MySQL and SQL.</p>
+          <span class="skill-level">COURSEWORK</span>
+        </div>
+
+        <div class="card skill-box">
+          <span class="skill-num">04</span>
+          <h3>Workflow &amp; Design</h3>
+          <p>Wireframing, responsive layouts, Git version control, and team collaboration.</p>
+          <span class="skill-level">PRACTICE</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="block container" id="experience">
+      <div class="section-head">
+        <div>
+          <span class="kicker">04 / Background</span>
+          <h2 class="sec-title">Education &amp; experience.</h2>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="card timeline-row">
+          <div class="timeline-period">EDUCATION</div>
+          <div>
+            <h3>Information Technology Student</h3>
+            <p>Hands-on coursework covering web development, interface design, databases, networking, and system analysis.</p>
+          </div>
+        </div>
+
+        <div class="card timeline-row">
+          <div class="timeline-period">OJT TRAINING</div>
+          <div>
+            <h3>On-the-Job Training — Service Operations</h3>
+            <p>Gained practical workplace habits, team coordination, time discipline, and customer-focused communication.</p>
+          </div>
+        </div>
+
+        <div class="card timeline-row">
+          <div class="timeline-period">EXPERIENCE</div>
+          <div>
+            <h3>Field &amp; Operations Support Roles</h3>
+            <p>Developed reliability, task prioritization, and steady problem-solving under real-world schedules.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block container" id="contact">
+      <div class="contact-card">
+        <span class="kicker">05 / Contact</span>
+        <h2>Let’s build something useful together.</h2>
+        <p>
+          Open to frontend internships, junior opportunities, student collaborations, and helpful feedback.
+        </p>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:xyriel.capuli.dev@example.com?subject=Portfolio%20Inquiry%20%E2%80%94%20Xyriel%20D.%20Capuli">
+            Send an Email ↗
+          </a>
+          <a class="btn btn-secondary" href="#home">Back to Top</a>
+        </div>
+        <div class="contact-meta">
+          <span><strong>Xyriel D. Capuli</strong></span>
+          <span>Aspiring Frontend Developer</span>
+          <span>Philippines</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Xyriel D. Capuli. All rights reserved.</span>
+      <span>Designed &amp; coded with HTML, CSS &amp; JavaScript.</span>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-top">
+        <span class="kicker" id="modalKicker">PROJECT DETAILS</span>
+        <button class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+      </div>
+      <h3 id="modalTitle">Project Title</h3>
+      <p id="modalSummary">Project description.</p>
+      <ul class="modal-list" id="modalHighlights"></ul>
+      <button class="btn btn-secondary" id="modalDone">Close</button>
+    </div>
+  </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
